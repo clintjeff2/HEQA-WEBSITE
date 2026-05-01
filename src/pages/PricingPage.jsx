@@ -40,7 +40,7 @@ export default function PricingPage() {
             transition={{ delay: 0.2 }}
             className="mt-6 text-lg text-blue-100/80 max-w-2xl mx-auto"
           >
-            Start free, upgrade anytime from just 249 XAF/week. Pay with MTN
+            Start free, upgrade anytime from just 399 XAF/week. Pay with MTN
             MoMo or Orange Money. Launching May 20, 2026.
           </motion.p>
         </div>
