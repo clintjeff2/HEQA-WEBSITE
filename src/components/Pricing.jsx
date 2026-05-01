@@ -26,7 +26,7 @@ const plans = [
   },
   {
     name: "Weekly",
-    price: "249",
+    price: "399",
     currency: "FCFA",
     period: "/week",
     description: "Perfect for quick exam crunch sessions.",
@@ -47,7 +47,7 @@ const plans = [
   },
   {
     name: "Monthly",
-    price: "599",
+    price: "1,099",
     currency: "FCFA",
     period: "/month",
     description: "Our most popular plan. Best value for consistent study.",
@@ -68,10 +68,10 @@ const plans = [
   },
   {
     name: "Yearly",
-    price: "2,499",
+    price: "4,999",
     currency: "FCFA",
     period: "/year",
-    yearlyPrice: "Save 65% vs monthly",
+    yearlyPrice: "Save 62% vs monthly",
     description: "Best deal. Lock in a full year of unlimited access.",
     features: [
       { text: "Everything in Monthly, plus:", included: true },
