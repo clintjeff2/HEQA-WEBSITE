@@ -17,7 +17,7 @@ const faqCategories = [
       {
         question: "Is HEQA Solutions free to use?",
         answer:
-          "Yes! HEQA has a generous free tier that gives you access to past papers with ad-supported viewing. You can open papers, practice questions, see your results, and use the leaderboard — all for free. Premium unlocks the full experience: offline downloads, ad-free studying, detailed analytics, and unlimited access to all content. Premium starts at just 2,000 FCFA/month.",
+          "Yes! HEQA has a generous free tier that gives you access to past papers with ad-supported viewing. You can open papers, practice questions, see your results, and use the leaderboard — all for free. Premium unlocks the full experience: offline downloads, ad-free studying, detailed analytics, and unlimited access to all content. Premium starts at just 1,099 FCFA/month.",
       },
       {
         question: "Which devices does the app support?",
@@ -98,7 +98,7 @@ const faqCategories = [
       {
         question: "How much does Premium cost?",
         answer:
-          "Premium pricing is designed to be affordable for Cameroonian students:\n\n• Monthly: 2,000 FCFA/month\n• Yearly: 15,000 FCFA/year (save 37%)\n• Lifetime: 25,000 FCFA (one-time payment)\n\nFor reference, monthly Premium costs less than 3 meals. We believe every student deserves access to quality exam prep without financial barriers.",
+          "Premium pricing is designed to be affordable for Cameroonian students:\n\n• Weekly: 399 FCFA/week\n• Monthly: 1,099 FCFA/month\n• Yearly: 4,999 FCFA/year (save 62%)\n\nFor reference, monthly Premium costs less than 2 meals. We believe every student deserves access to quality exam prep without financial barriers.",
       },
       {
         question: "How do I pay for Premium?",
