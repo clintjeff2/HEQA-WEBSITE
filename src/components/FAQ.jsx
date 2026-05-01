@@ -12,7 +12,7 @@ const faqs = [
   {
     question: "Is HEQA Solutions free to use?",
     answer:
-      "Yes! HEQA has a generous free plan that gives you access to the last 2 years of past questions with basic answers. Premium unlocks offline mode, detailed solutions, analytics, and an ad-free experience — starting at just 2,000 FCFA/month.",
+      "Yes! HEQA has a generous free plan that gives you access to the last 2 years of past questions with basic answers. Premium unlocks offline mode, detailed solutions, analytics, and an ad-free experience — starting at just 399 FCFA/week.",
   },
   {
     question: "Is the app available on both Android and iOS?",
@@ -37,7 +37,7 @@ const faqs = [
   {
     question: "How do I pay for Premium?",
     answer:
-      "We accept MTN Mobile Money and Orange Mobile Money — the most convenient payment methods in Cameroon. You can subscribe monthly (2,000 FCFA) or yearly (15,000 FCFA — save 37%). Payment is processed securely within the app.",
+      "We accept MTN Mobile Money and Orange Mobile Money — the most convenient payment methods in Cameroon. You can subscribe weekly (399 FCFA), monthly (1,099 FCFA), or yearly (4,999 FCFA — save 62%). Payment is processed securely within the app.",
   },
   {
     question: "Can my school get bulk Premium access?",
