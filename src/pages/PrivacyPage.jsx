@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 export default function PrivacyPage() {
-  const lastUpdated = "June 15, 2025";
+  const lastUpdated = "May 1, 2026";
 
   return (
     <>
@@ -36,55 +36,71 @@ export default function PrivacyPage() {
       {/* Content */}
       <section className="py-16 bg-white dark:bg-slate-950 transition-colors">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="prose prose-slate dark:prose-invert max-w-none prose-headings:font-heading prose-headings:font-extrabold prose-p:leading-relaxed prose-li:leading-relaxed">
+          <div className="prose prose-slate dark:prose-invert max-w-none prose-headings:font-heading prose-headings:font-extrabold prose-p:leading-relaxed prose-p:text-justify prose-li:leading-relaxed">
             <p>
-              HEQA Solutions ("we", "us", "our") operates the HEQA Solutions
-              mobile application (the "App"). This Privacy Policy explains how
-              we collect, use, disclose, and safeguard your information when you
-              use our App. Please read this policy carefully.
+              HEQA Solutions (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;)
+              operates the HEQA Solutions mobile application (the
+              &quot;App&quot;). This Privacy Policy explains exactly what
+              information we collect, why we collect it, how it is stored, and
+              what rights you have over it. We are committed to full
+              transparency — every item listed below reflects what is actually
+              implemented in our app.
             </p>
 
             <h2 className="flex items-center gap-3">
               <Database className="w-6 h-6 text-primary-600 flex-shrink-0" />{" "}
               Information We Collect
             </h2>
-            <h3>Personal Information You Provide</h3>
+
+            <h3>Information You Provide Directly</h3>
             <ul>
               <li>
-                <strong>Account information:</strong> Name, email address,
-                password (encrypted), and HND specialty when you create an
-                account.
+                <strong>Full name</strong> — provided during registration and
+                displayed in your profile and on the leaderboard.
               </li>
               <li>
-                <strong>Profile information:</strong> Optional profile photo and
-                display name preferences.
+                <strong>Email address</strong> — used for account creation,
+                email verification, and password reset.
               </li>
               <li>
-                <strong>Payment information:</strong> Mobile Money phone number
-                for Premium transactions. We do not store your Mobile Money PIN
-                or balance information.
+                <strong>Phone number</strong> — provided at registration and
+                used to initiate Mobile Money payment for Premium subscriptions.
+                We do not store your Mobile Money PIN or account balance.
               </li>
               <li>
-                <strong>Support communications:</strong> Messages you send us
-                via WhatsApp, email, or in-app support.
+                <strong>HND specialty</strong> — selected during registration to
+                personalise the papers and courses shown to you.
+              </li>
+              <li>
+                <strong>Support messages</strong> — text messages exchanged with
+                our team via the in-app support chat.
               </li>
             </ul>
 
             <h3>Information Collected Automatically</h3>
             <ul>
               <li>
-                <strong>Usage data:</strong> Questions answered, practice
-                sessions completed, papers accessed, study streaks, leaderboard
-                scores, and learning progress.
+                <strong>Device information</strong> — device model, operating
+                system version, app version, and platform (Android or iOS). This
+                is used to diagnose issues and optimise the experience.
               </li>
               <li>
-                <strong>Device information:</strong> Device model, operating
-                system version, app version, and screen resolution — used to
-                optimise the app experience.
+                <strong>Study activity</strong> — events such as viewing a
+                question, attempting an answer (including whether the answer was
+                correct), accessing a paper, adding or removing a bookmark, and
+                starting or ending a study session. These events record a
+                timestamp, the question or paper involved, and the time taken.
               </li>
               <li>
-                <strong>Analytics data:</strong> Anonymised usage patterns
-                through analytics tools to improve our features.
+                <strong>Practice session results</strong> — for each completed
+                practice or timed session: the paper attempted, number of
+                questions answered correctly, incorrectly, or skipped, overall
+                score, and session duration.
+              </li>
+              <li>
+                <strong>Study streaks and progress statistics</strong> —
+                aggregated from your activity to calculate your current streak,
+                total questions answered, and leaderboard ranking.
               </li>
             </ul>
 
@@ -94,56 +110,52 @@ export default function PrivacyPage() {
             </h2>
             <ul>
               <li>
-                Provide, maintain, and improve the App's features and services.
+                To create and manage your account and authenticate your
+                identity.
               </li>
               <li>
-                Personalise your experience — showing relevant papers and
-                courses for your specialty.
+                To personalise the papers, courses, and recommendations shown
+                based on your HND specialty.
               </li>
               <li>
-                Calculate your study statistics, leaderboard ranking, and streak
-                data.
+                To calculate and display your study streak, leaderboard
+                position, and progress analytics.
               </li>
-              <li>Process Premium subscription payments.</li>
               <li>
-                Send important notifications: new paper releases, subscription
-                renewals, streak reminders (optional).
+                To process Premium subscription payments via MTN or Orange
+                Mobile Money.
               </li>
-              <li>Respond to your support queries and feedback.</li>
               <li>
-                Analyse usage patterns to improve the App and add features
-                students actually need.
+                To send push notifications — new paper releases for your
+                specialty, solution availability alerts, and streak reminders.
+                You can disable these at any time.
+              </li>
+              <li>
+                To provide in-app customer support through the support chat.
+              </li>
+              <li>
+                To diagnose technical issues and improve app performance using
+                device and session information.
+              </li>
+              <li>
+                To improve features and content using anonymised, aggregated
+                study patterns.
               </li>
             </ul>
 
             <h2 className="flex items-center gap-3">
               <Lock className="w-6 h-6 text-primary-600 flex-shrink-0" /> Data
-              Storage & Security
+              Storage &amp; Security
             </h2>
             <p>
-              Your data is stored on{" "}
-              <strong>secure cloud infrastructure</strong>, an enterprise-grade
-              cloud platform trusted by millions of applications worldwide. All
-              data is:
-            </p>
-            <ul>
-              <li>Encrypted in transit using TLS/SSL.</li>
-              <li>
-                Protected by industry-standard authentication with server-side
-                token verification.
-              </li>
-              <li>
-                Secured through role-based access control — only authorised team
-                members can access admin functions.
-              </li>
-              <li>
-                Backed up regularly with Google's infrastructure redundancy.
-              </li>
-            </ul>
-            <p>
-              No system is 100% secure. While we use commercially reasonable
-              measures to protect your data, we cannot guarantee absolute
-              security.
+              All data is stored on Google Firebase — an enterprise-grade cloud
+              platform with ISO 27001 and SOC 2 certifications. Every piece of
+              data transmitted between the app and our servers is encrypted
+              using TLS/SSL. Access to your data is governed by strict Firestore
+              Security Rules and server-side role-based access control, ensuring
+              that only you and authorised HEQA administrators can read your
+              records. No system is 100% immune to threats; we strongly advise
+              keeping your account credentials confidential.
             </p>
 
             <h2 className="flex items-center gap-3">
@@ -152,23 +164,25 @@ export default function PrivacyPage() {
             </h2>
             <p>
               We <strong>do not sell, rent, or trade</strong> your personal
-              information. We may share limited data with:
+              data. We share limited information only with the following trusted
+              service providers, strictly as needed to operate the App:
             </p>
             <ul>
               <li>
-                <strong>Cloud Infrastructure:</strong> For secure storage,
-                authentication, analytics, and crash reporting.
+                <strong>Google Firebase / Google Cloud</strong> — cloud
+                database, authentication, push notifications, and hosting.
               </li>
               <li>
-                <strong>Google AdMob:</strong> For displaying advertisements in
-                the free tier. AdMob may use device identifiers and anonymised
-                data for ad personalisation according to Google's privacy
-                policies.
+                <strong>Google AdMob</strong> — for serving advertisements in
+                the free tier. AdMob may use a device advertising identifier and
+                anonymised signals to serve relevant ads, subject to Google's
+                own privacy policy. Premium subscribers do not see ads.
               </li>
               <li>
-                <strong>Payment processors:</strong> MTN Mobile Money and Orange
-                Money for processing Premium payments — limited to the
-                information necessary to complete the transaction.
+                <strong>MTN Mobile Money / Orange Money</strong> — your phone
+                number is passed to the payment processor solely to initiate the
+                subscription transaction. We do not receive or store your PIN,
+                balance, or full transaction history.
               </li>
             </ul>
 
@@ -177,59 +191,65 @@ export default function PrivacyPage() {
               Notifications
             </h2>
             <p>
-              With your permission, we send push notifications for: new paper
-              releases relevant to your specialty, streak reminders, leaderboard
-              updates, and important app announcements. You can disable
-              notifications at any time in your device settings or within the
-              app's Settings screen.
+              We request permission to send push notifications when you first
+              launch the app. Notifications are used exclusively for: new exam
+              paper releases relevant to your specialty, solution availability
+              alerts, study streak reminders, and important account notices. You
+              can revoke notification permission at any time via your
+              device&apos;s Settings &gt; Notifications, or from within the
+              app&apos;s Settings screen.
             </p>
 
             <h2 className="flex items-center gap-3">
               <Trash2 className="w-6 h-6 text-primary-600 flex-shrink-0" /> Your
               Rights
             </h2>
-            <p>You have the right to:</p>
+            <p>You have the following rights regarding your personal data:</p>
             <ul>
               <li>
-                <strong>Access</strong> your personal data — available in your
-                profile and analytics screens within the app.
+                <strong>Access</strong> — view your stored profile, analytics,
+                and activity data within the app's Profile and Analytics
+                screens.
               </li>
               <li>
-                <strong>Correct</strong> inaccurate information — edit your
-                profile in the app's Settings screen.
+                <strong>Correction</strong> — update your name, email,
+                specialty, or phone number via the Settings screen.
               </li>
               <li>
-                <strong>Delete</strong> your account and associated data —
-                contact us and we will delete your account within 30 days.
+                <strong>Deletion</strong> — request full account deletion by
+                emailing us. All personal data is permanently removed within 30
+                days of a confirmed deletion request.
               </li>
               <li>
-                <strong>Opt out</strong> of marketing notifications at any time.
+                <strong>Opt-out</strong> — unsubscribe from push notifications
+                at any time without affecting your access to the App.
               </li>
             </ul>
 
-            <h2>Children's Privacy</h2>
+            <h2>Children&apos;s Privacy</h2>
             <p>
-              HEQA Solutions is designed for university-level students
-              (typically 18+). We do not knowingly collect personal data from
-              children under 13. If you believe a child under 13 has provided us
-              with personal information, please contact us and we will promptly
-              delete it.
+              HEQA Solutions is designed for university-level students aged 18
+              and above. We do not knowingly collect personal data from anyone
+              under the age of 13. If you believe that a child under 13 has
+              created an account or provided personal information, please
+              contact us immediately and we will delete the data without delay.
             </p>
 
             <h2>Third-Party Links</h2>
             <p>
-              The App may contain links to third-party websites or services
-              (e.g., Google Play Store, WhatsApp). We are not responsible for
-              the privacy practices of these third parties. We encourage you to
-              review their privacy policies.
+              The App may contain links to third-party services such as the
+              Google Play Store or WhatsApp. We are not responsible for the
+              privacy practices of those services and encourage you to review
+              their respective privacy policies.
             </p>
 
             <h2>Changes to This Policy</h2>
             <p>
-              We may update this Privacy Policy from time to time. We will
-              notify you of material changes through an in-app notification or a
-              prominent notice on this page. Your continued use of the App after
-              changes constitutes acceptance of the updated policy.
+              We may update this Privacy Policy when our practices change. We
+              will notify you of material changes via an in-app notification or
+              by updating the &quot;Last updated&quot; date at the top of this
+              page. Continued use of the App after the effective date of a
+              change constitutes your acceptance of the revised policy.
             </p>
 
             <h2 className="flex items-center gap-3">
@@ -237,8 +257,8 @@ export default function PrivacyPage() {
               Contact Us
             </h2>
             <p>
-              If you have questions about this Privacy Policy or your data,
-              contact us:
+              For any questions, data requests, or concerns about this Privacy
+              Policy, please contact us:
             </p>
             <ul>
               <li>
