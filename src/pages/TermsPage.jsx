@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { FileText, Mail } from "lucide-react";
 
 export default function TermsPage() {
-  const lastUpdated = "June 15, 2025";
+  const lastUpdated = "May 1, 2026";
 
   return (
     <>
@@ -76,8 +76,8 @@ export default function TermsPage() {
             <h3>Premium Subscription</h3>
             <ul>
               <li>
-                Premium is available as monthly (2,000 FCFA), yearly (15,000
-                FCFA), or lifetime (25,000 FCFA) plans.
+                Premium is available as weekly (399 FCFA), monthly (1,099 FCFA),
+                or yearly (4,999 FCFA) plans.
               </li>
               <li>
                 Payment is processed through MTN Mobile Money or Orange Money.
