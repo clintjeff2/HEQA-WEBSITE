@@ -45,7 +45,7 @@ const solutions = [
   },
   {
     icon: <Globe className="w-5 h-5" />,
-    text: "Free to start — Premium is affordable at 2,000 FCFA/month",
+    text: "Free to start — Premium from just 399 FCFA/week or 1,099 FCFA/month",
   },
   {
     icon: <Smartphone className="w-5 h-5" />,
