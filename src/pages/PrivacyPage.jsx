@@ -216,9 +216,23 @@ export default function PrivacyPage() {
                 specialty, or phone number via the Settings screen.
               </li>
               <li>
-                <strong>Deletion</strong> — request full account deletion by
-                emailing us. All personal data is permanently removed within 30
-                days of a confirmed deletion request.
+                <strong>Deletion</strong> — you can request full account
+                deletion via our{" "}
+                <a
+                  href="/delete-account"
+                  className="underline hover:text-white/80"
+                >
+                  Delete Account form
+                </a>{" "}
+                or request removal of specific data only via our{" "}
+                <a
+                  href="/delete-data"
+                  className="underline hover:text-white/80"
+                >
+                  Delete My Data form
+                </a>
+                . All personal data is permanently removed within 30 days of a
+                confirmed deletion request.
               </li>
               <li>
                 <strong>Opt-out</strong> — unsubscribe from push notifications
