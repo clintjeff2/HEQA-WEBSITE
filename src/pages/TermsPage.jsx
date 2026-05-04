@@ -181,7 +181,24 @@ export default function TermsPage() {
 
             <h2>10. Account Termination</h2>
             <ul>
-              <li>You may delete your account at any time by contacting us.</li>
+              <li>
+                You may delete your account at any time using our{" "}
+                <a
+                  href="/delete-account"
+                  className="underline hover:opacity-80"
+                >
+                  Delete Account form
+                </a>
+                .
+              </li>
+              <li>
+                You may also request deletion of specific personal data without
+                closing your account using our{" "}
+                <a href="/delete-data" className="underline hover:opacity-80">
+                  Delete My Data form
+                </a>
+                .
+              </li>
               <li>
                 We reserve the right to suspend or terminate accounts that
                 violate these Terms.
