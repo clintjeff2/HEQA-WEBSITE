@@ -19,6 +19,8 @@ import NotFoundPage from "./pages/NotFoundPage";
 import WaitingListPage from "./pages/WaitingListPage";
 import EmailVerifiedPage from "./pages/EmailVerifiedPage";
 import ResetSuccessPage from "./pages/ResetSuccessPage";
+import DeleteAccountPage from "./pages/DeleteAccountPage";
+import DeleteDataPage from "./pages/DeleteDataPage";
 
 function App() {
   const { scrollYProgress } = useScroll();
@@ -72,6 +74,8 @@ function App() {
           <Route path="/waitlist" element={<WaitingListPage />} />
           <Route path="/verified" element={<EmailVerifiedPage />} />
           <Route path="/reset-success" element={<ResetSuccessPage />} />
+          <Route path="/delete-account" element={<DeleteAccountPage />} />
+          <Route path="/delete-data" element={<DeleteDataPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
