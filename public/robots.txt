@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /verified
 
-Sitemap: https://heqasolutions.com/sitemap.xml
+Sitemap: https://www.heqasolutions.com/sitemap.xml
 
 User-agent: Googlebot
 Allow: /
