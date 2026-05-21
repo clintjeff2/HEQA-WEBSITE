@@ -1,4 +1,6 @@
 import React from "react";
+import SEO from "../components/SEO";
+
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Home, ArrowLeft } from "lucide-react";
@@ -6,6 +8,7 @@ import { Home, ArrowLeft } from "lucide-react";
 export default function NotFoundPage() {
   return (
     <section className="min-h-[80vh] flex items-center justify-center bg-white dark:bg-slate-950 transition-colors">
+      <SEO title="404 - Not Found" />
       <div className="max-w-lg mx-auto px-4 text-center">
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}

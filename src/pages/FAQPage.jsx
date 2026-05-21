@@ -1,4 +1,6 @@
 import React, { useState } from "react";
+import SEO from "../components/SEO";
+
 import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ChevronDown, MessageCircle, Mail } from "lucide-react";
@@ -164,6 +166,7 @@ export default function FAQPage() {
 
   return (
     <>
+      <SEO title="FAQ" description="Frequently Asked Questions about HEQA Solutions, subscriptions, downloads, and exams." canonical="https://www.heqasolutions.com/faq" />
       {/* Hero */}
       <section className="relative pt-32 pb-20 bg-gradient-to-b from-primary-600 via-primary-700 to-primary-800 dark:from-slate-950 dark:via-primary-950 dark:to-slate-950 overflow-hidden">
         <div

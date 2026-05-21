@@ -11,6 +11,7 @@
  */
 
 import React, { useEffect, useState } from "react";
+import SEO from "../components/SEO";
 
 const DEEP_LINK = "heqa://email-verified";
 const APP_STORE_URL = "https://heqasolutions.com"; // update when live on stores
@@ -47,18 +48,20 @@ export default function EmailVerifiedPage() {
   };
 
   return (
-    <div
-      style={{
-        minHeight: "100vh",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        background: "linear-gradient(135deg, #EFF6FF 0%, #F0FDF4 100%)",
-        padding: "24px 16px",
-        fontFamily:
-          "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-      }}
-    >
+    <>
+      <SEO title="Email Verified" canonical="https://www.heqasolutions.com/verified" />
+      <div
+        style={{
+          minHeight: "100vh",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          background: "linear-gradient(135deg, #EFF6FF 0%, #F0FDF4 100%)",
+          padding: "24px 16px",
+          fontFamily:
+            "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        }}
+      >
       <div
         style={{
           background: "#FFFFFF",
@@ -274,6 +277,7 @@ export default function EmailVerifiedPage() {
           </p>
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 }

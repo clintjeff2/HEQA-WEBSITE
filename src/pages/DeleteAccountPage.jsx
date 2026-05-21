@@ -1,4 +1,6 @@
 import React, { useState } from "react";
+import SEO from "../components/SEO";
+
 import { motion } from "framer-motion";
 import {
   Trash2,
@@ -52,6 +54,7 @@ export default function DeleteAccountPage() {
 
   return (
     <>
+      <SEO title="Delete Account" canonical="https://www.heqasolutions.com/delete-account" />
       {/* Hero */}
       <section className="relative pt-32 pb-16 bg-gradient-to-b from-slate-900 to-slate-950 overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">

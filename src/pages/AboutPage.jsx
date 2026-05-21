@@ -1,4 +1,6 @@
 import React from "react";
+import SEO from "../components/SEO";
+
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import {
@@ -20,6 +22,7 @@ import paperImg from "../assets/HEQA NAME SCREEN IMAGES/Exam Paper list screen l
 export default function AboutPage() {
   return (
     <>
+      <SEO title="About Us" description="Learn about HEQA Solutions and our mission to provide the best exam preparation for students in Cameroon." canonical="https://www.heqasolutions.com/about" />
       {/* Hero */}
       <section className="relative pt-32 pb-20 bg-gradient-to-b from-primary-600 via-primary-700 to-primary-800 dark:from-slate-950 dark:via-primary-950 dark:to-slate-950 overflow-hidden">
         <div

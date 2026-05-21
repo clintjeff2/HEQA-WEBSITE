@@ -1,4 +1,6 @@
 import React from "react";
+import SEO from "../components/SEO";
+
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import {
@@ -17,6 +19,7 @@ export default function PrivacyPage() {
 
   return (
     <>
+      <SEO title="Privacy Policy" description="Privacy policy and data protection for HEQA Solutions." canonical="https://www.heqasolutions.com/privacy" />
       {/* Hero */}
       <section className="relative pt-32 pb-16 bg-gradient-to-b from-slate-900 to-slate-950 overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">

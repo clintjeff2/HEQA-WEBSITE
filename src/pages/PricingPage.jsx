@@ -1,4 +1,6 @@
 import React from "react";
+import SEO from "../components/SEO";
+
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import Pricing from "../components/Pricing";
@@ -8,6 +10,7 @@ import CTABanner from "../components/CTABanner";
 export default function PricingPage() {
   return (
     <>
+      <SEO title="Pricing" description="Affordable premium plans for HEQA Solutions. Get full access to expert solutions for exams." canonical="https://www.heqasolutions.com/pricing" />
       {/* Hero */}
       <section className="relative pt-32 pb-12 bg-gradient-to-b from-primary-600 via-primary-700 to-primary-800 dark:from-slate-950 dark:via-primary-950 dark:to-slate-950 overflow-hidden">
         <div

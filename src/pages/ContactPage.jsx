@@ -1,4 +1,6 @@
 import React, { useState } from "react";
+import SEO from "../components/SEO";
+
 import { motion } from "framer-motion";
 import {
   Mail,
@@ -56,6 +58,7 @@ export default function ContactPage() {
 
   return (
     <>
+      <SEO title="Contact Us" description="Get in touch with HEQA Solutions. Customer support, feedback, and inquiries." canonical="https://www.heqasolutions.com/contact" />
       {/* Hero */}
       <section className="relative pt-32 pb-20 bg-gradient-to-b from-primary-600 via-primary-700 to-primary-800 dark:from-slate-950 dark:via-primary-950 dark:to-slate-950 overflow-hidden">
         <div

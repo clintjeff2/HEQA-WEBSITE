@@ -1,4 +1,6 @@
 import React, { useRef } from "react";
+import SEO from "../components/SEO";
+
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { Link } from "react-router-dom";
 import {
@@ -231,6 +233,7 @@ function FeatureCard({ feature, idx }) {
 export default function FeaturesPage() {
   return (
     <>
+      <SEO title="Features" description="Explore the features of HEQA Solutions app, including offline mode, 50,000+ past questions, and practice tools." canonical="https://www.heqasolutions.com/features" />
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 bg-gradient-to-b from-primary-600 via-primary-700 to-primary-800 dark:from-slate-950 dark:via-primary-950 dark:to-slate-950 overflow-hidden">
         <div

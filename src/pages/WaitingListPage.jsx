@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
+import SEO from "../components/SEO";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Rocket,
@@ -123,6 +124,7 @@ export default function WaitingListPage() {
 
   return (
     <>
+      <SEO title="Waitlist" description="Join the HEQA Solutions waitlist to be notified when we launch new features." canonical="https://www.heqasolutions.com/waitlist" />
       {/* Hero */}
       <section className="relative pt-32 pb-20 bg-gradient-to-br from-primary-700 via-primary-800 to-slate-900 overflow-hidden">
         <div

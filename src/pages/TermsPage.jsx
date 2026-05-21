@@ -1,4 +1,6 @@
 import React from "react";
+import SEO from "../components/SEO";
+
 import { motion } from "framer-motion";
 import { FileText, Mail } from "lucide-react";
 
@@ -7,6 +9,7 @@ export default function TermsPage() {
 
   return (
     <>
+      <SEO title="Terms of Service" description="Terms of service and usage guidelines for HEQA Solutions." canonical="https://www.heqasolutions.com/terms" />
       {/* Hero */}
       <section className="relative pt-32 pb-16 bg-gradient-to-b from-slate-900 to-slate-950 overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">

@@ -13,6 +13,7 @@
  */
 
 import React, { useEffect, useState } from "react";
+import SEO from "../components/SEO";
 
 const DEEP_LINK = "heqa://reset-password";
 const APP_STORE_URL = "https://heqasolutions.com"; // update when live on App Store
@@ -35,18 +36,20 @@ export default function ResetSuccessPage() {
   };
 
   return (
-    <div
-      style={{
-        minHeight: "100vh",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        background: "linear-gradient(135deg, #EFF6FF 0%, #EFF6FF 100%)",
-        padding: "24px 16px",
-        fontFamily:
-          "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-      }}
-    >
+    <>
+      <SEO title="Password Reset Success" canonical="https://www.heqasolutions.com/reset-success" />
+      <div
+        style={{
+          minHeight: "100vh",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          background: "linear-gradient(135deg, #EFF6FF 0%, #EFF6FF 100%)",
+          padding: "24px 16px",
+          fontFamily:
+            "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        }}
+      >
       <div
         style={{
           background: "#FFFFFF",
@@ -245,6 +248,7 @@ export default function ResetSuccessPage() {
           </p>
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 }
