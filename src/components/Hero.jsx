@@ -4,14 +4,13 @@ import {
   ArrowRight,
   Star,
   Download,
-  Play,
-  Sparkles,
   Users,
   BookOpen,
   CheckCircle,
-  Rocket,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+
+const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5Debno89rhtcjoGvBoHsxz.apk";
 import MagneticWrapper from "./MagneticWrapper";
 import mockupImage1 from "../assets/HEQA NAME SCREEN IMAGES/Premium Homescreen.jpg";
 import mockupImage2 from "../assets/HEQA NAME SCREEN IMAGES/Practice By Paper Screen darkmode Best.jpg";
@@ -131,8 +130,8 @@ export default function Hero() {
               variants={itemVariants}
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold-400/20 backdrop-blur-sm border border-gold-400/30 text-gold-400 text-sm font-bold mb-8 cursor-default"
             >
-              <Rocket className="w-4 h-4" />
-              <span>Launching May 20, 2026 — Join the Waitlist!</span>
+              <Download className="w-4 h-4" />
+              <span>Now Live on Android — Download Free!</span>
             </motion.div>
 
             {/* Headline */}
@@ -168,16 +167,16 @@ export default function Hero() {
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 mb-10">
               <MagneticWrapper strength={0.4}>
-                <Link to="/waitlist">
+                <a href={ANDROID_APK_URL} target="_blank" rel="noopener noreferrer">
                   <motion.button
                     whileHover={{ scale: 1.05, y: -2 }}
                     whileTap={{ scale: 0.95 }}
                     className="inline-flex justify-center items-center gap-2.5 bg-gold-500 hover:bg-gold-600 text-white px-8 py-4 rounded-full text-base font-bold transition-all shadow-xl shadow-gold-500/20 group h-full"
                   >
-                    <Rocket className="w-5 h-5" />
-                    Join the Waiting List
+                    <Download className="w-5 h-5" />
+                    Download for Android
                   </motion.button>
-                </Link>
+                </a>
               </MagneticWrapper>
 
               <MagneticWrapper strength={0.4}>

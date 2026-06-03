@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, Download, Sun, Moon, Rocket } from "lucide-react";
+import { Menu, X, Download, Sun, Moon } from "lucide-react";
 import logoTransparent from "../assets/heqa-logo-transparent.png";
+
+const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5Debno89rhtcjoGvBoHsxz.apk";
 
 export default function Navbar({ theme, toggleTheme }) {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -134,16 +136,16 @@ export default function Navbar({ theme, toggleTheme }) {
               )}
             </motion.button>
 
-            <Link to="/waitlist">
+            <a href={ANDROID_APK_URL} target="_blank" rel="noopener noreferrer">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all shadow-lg shadow-gold-500/25 hover:shadow-gold-500/40"
+                className="inline-flex items-center gap-2 bg-primary-600 hover:bg-primary-700 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all shadow-lg shadow-primary-500/25 hover:shadow-primary-500/40"
               >
-                <Rocket className="w-4 h-4" />
-                Join Waitlist
+                <Download className="w-4 h-4" />
+                Download Android
               </motion.button>
-            </Link>
+            </a>
           </div>
 
           {/* Mobile Menu Button & Theme Toggle */}
@@ -214,13 +216,15 @@ export default function Navbar({ theme, toggleTheme }) {
                 ))}
               </div>
               <div className="mt-6 px-4">
-                <Link
-                  to="/waitlist"
-                  className="w-full bg-gold-500 hover:bg-gold-600 text-white px-6 py-3.5 rounded-xl font-semibold transition-all shadow-lg flex items-center justify-center gap-2"
+                <a
+                  href={ANDROID_APK_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full bg-primary-600 hover:bg-primary-700 text-white px-6 py-3.5 rounded-xl font-semibold transition-all shadow-lg flex items-center justify-center gap-2"
                 >
-                  <Rocket className="w-5 h-5" />
-                  Join the Waiting List
-                </Link>
+                  <Download className="w-5 h-5" />
+                  Download Android App
+                </a>
               </div>
             </div>
           </motion.div>

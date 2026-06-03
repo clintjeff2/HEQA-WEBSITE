@@ -1,8 +1,10 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Sparkles, ArrowRight, Rocket } from "lucide-react";
+import { Download, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import MagneticWrapper from "./MagneticWrapper";
+
+const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5Debno89rhtcjoGvBoHsxz.apk";
 
 export default function CTABanner() {
   return (
@@ -22,22 +24,6 @@ export default function CTABanner() {
           {/* Glowing orbs */}
           <div className="absolute top-0 left-1/4 w-80 h-80 bg-gold-400/20 rounded-full blur-[120px]" />
           <div className="absolute bottom-0 right-1/4 w-60 h-60 bg-accent-500/20 rounded-full blur-[100px]" />
-
-          {/* Floating sparkles */}
-          <motion.div
-            animate={{ y: [0, -20, 0], rotate: [0, 10, 0] }}
-            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute top-12 left-12 text-white/10 hidden md:block"
-          >
-            <Sparkles className="w-16 h-16" />
-          </motion.div>
-          <motion.div
-            animate={{ y: [0, 20, 0], rotate: [0, -10, 0] }}
-            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute bottom-12 right-12 text-white/10 hidden md:block"
-          >
-            <Sparkles className="w-20 h-20" />
-          </motion.div>
 
           {/* Content */}
           <div className="relative z-10 max-w-3xl mx-auto">
@@ -69,21 +55,33 @@ export default function CTABanner() {
               transition={{ delay: 0.1 }}
               className="text-lg md:text-xl text-blue-200/80 mb-12 leading-relaxed max-w-2xl mx-auto"
             >
-              Join the waiting list and get free premium access on launch day.
-              Launching May 20, 2026.
+              Download the app now and get instant access to 50,000+ past questions.
+              Available free on Android.
             </motion.p>
 
             {/* Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
               <MagneticWrapper strength={0.3}>
-                <Link to="/waitlist">
+                <a href={ANDROID_APK_URL} target="_blank" rel="noopener noreferrer">
                   <motion.button
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    className="inline-flex justify-center items-center gap-2.5 bg-gold-500 hover:bg-gold-600 text-white px-10 py-4.5 rounded-full text-lg font-bold transition-all shadow-xl shadow-gold-500/20 h-full w-full sm:w-auto"
+                    className="inline-flex justify-center items-center gap-2.5 bg-gold-500 hover:bg-gold-600 text-white px-10 py-4 rounded-full text-lg font-bold transition-all shadow-xl shadow-gold-500/20 h-full w-full sm:w-auto"
                   >
-                    <Rocket className="w-6 h-6" />
-                    Join the Waiting List
+                    <Download className="w-6 h-6" />
+                    Download for Android
+                  </motion.button>
+                </a>
+              </MagneticWrapper>
+              <MagneticWrapper strength={0.3}>
+                <Link to="/features">
+                  <motion.button
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
+                    className="inline-flex justify-center items-center gap-2.5 bg-white/10 hover:bg-white/20 text-white border border-white/25 px-10 py-4 rounded-full text-lg font-bold transition-all backdrop-blur-sm h-full w-full sm:w-auto"
+                  >
+                    Explore Features
+                    <ArrowRight className="w-5 h-5" />
                   </motion.button>
                 </Link>
               </MagneticWrapper>
@@ -95,7 +93,7 @@ export default function CTABanner() {
               transition={{ delay: 0.4 }}
               className="text-xs text-blue-300/60 uppercase tracking-widest font-bold"
             >
-              Free premium for early members • No credit card required
+              Free to download • iOS coming in 7 days
             </motion.p>
           </div>
         </div>
