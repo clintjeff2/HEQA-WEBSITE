@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
-const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5Debno89rhtcjoGvBoHsxz.apk";
+const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5D7ujE1QxcB2KKZeRGKovm.apk";
 import MagneticWrapper from "./MagneticWrapper";
 import mockupImage1 from "../assets/HEQA NAME SCREEN IMAGES/Premium Homescreen.jpg";
 import mockupImage2 from "../assets/HEQA NAME SCREEN IMAGES/Practice By Paper Screen darkmode Best.jpg";
