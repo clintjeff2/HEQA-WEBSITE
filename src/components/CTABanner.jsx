@@ -4,7 +4,7 @@ import { Download, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import MagneticWrapper from "./MagneticWrapper";
 
-const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5Debno89rhtcjoGvBoHsxz.apk";
+const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5D7ujE1QxcB2KKZeRGKovm.apk";
 
 export default function CTABanner() {
   return (

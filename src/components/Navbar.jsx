@@ -4,7 +4,7 @@ import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Download, Sun, Moon } from "lucide-react";
 import logoTransparent from "../assets/heqa-logo-transparent.png";
 
-const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5Debno89rhtcjoGvBoHsxz.apk";
+const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5D7ujE1QxcB2KKZeRGKovm.apk";
 
 export default function Navbar({ theme, toggleTheme }) {
   const [isScrolled, setIsScrolled] = useState(false);

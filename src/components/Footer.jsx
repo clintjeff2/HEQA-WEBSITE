@@ -5,7 +5,7 @@ import { Mail, MessageCircle } from "lucide-react";
 import logoTransparent from "../assets/heqa-logo-transparent.png";
 import IosComingSoonModal from "./IosComingSoonModal";
 
-const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5Debno89rhtcjoGvBoHsxz.apk";
+const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5D7ujE1QxcB2KKZeRGKovm.apk";
 
 const Facebook = () => (
   <svg

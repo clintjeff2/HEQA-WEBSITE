@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight, Sparkles, Layout } from "lucide-react";
 import IosComingSoonModal from "./IosComingSoonModal";
 
-const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5Debno89rhtcjoGvBoHsxz.apk";
+const ANDROID_APK_URL = "https://expo.dev/artifacts/eas/5D7ujE1QxcB2KKZeRGKovm.apk";
 
 import img1 from "../assets/HEQA NAME SCREEN IMAGES/Premium Home Screen light mode.jpg";
 import img2 from "../assets/HEQA NAME SCREEN IMAGES/Practice By Paper Screen darkmode Best.jpg";
