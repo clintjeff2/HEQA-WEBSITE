@@ -140,7 +140,11 @@ export default function Navbar({ theme, toggleTheme }) {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="inline-flex items-center gap-2 bg-primary-600 hover:bg-primary-700 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all shadow-lg shadow-primary-500/25 hover:shadow-primary-500/40"
+                className={`inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-sm font-semibold transition-all shadow-lg ${
+                  isScrolled
+                    ? "bg-primary-600 hover:bg-primary-700 text-white shadow-primary-500/25 hover:shadow-primary-500/40"
+                    : "bg-white hover:bg-slate-50 text-primary-600 shadow-white/20 hover:shadow-white/30"
+                }`}
               >
                 <Download className="w-4 h-4" />
                 Download Android
