@@ -12,15 +12,7 @@ import {
   Shield,
   Star,
 } from "lucide-react";
-import {
-  collection,
-  addDoc,
-  query,
-  where,
-  getDocs,
-  serverTimestamp,
-} from "firebase/firestore";
-import { db } from "../firebase";
+import { PORTAL_API_URL } from "../config/portalApi";
 
 const RELEASE_DATE = "May 20, 2026";
 
@@ -91,27 +83,37 @@ export default function WaitingListPage() {
         }
       }
 
-      // Check for duplicate
-      const q = query(
-        collection(db, "waitinglist"),
-        where("whatsapp", "==", normalizedNumber),
+      // The portal API does the duplicate check and the write with the Admin
+      // SDK. Firestore rules require a signed-in user, so this page can no
+      // longer touch the `waitinglist` collection from the browser.
+      const res = await fetch(
+        `${PORTAL_API_URL}/api/waitlist`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: name,
+            whatsapp: normalizedNumber,
+            level: parseInt(level),
+            phoneType: formData.phoneType,
+          }),
+        },
       );
-      const existing = await getDocs(q);
-      if (!existing.empty) {
+      const data = await res.json().catch(() => ({}));
+
+      if (res.status === 409) {
         setError("This WhatsApp number is already on the waiting list! 🎉");
-        setLoading(false);
         return;
       }
-
-      await addDoc(collection(db, "waitinglist"), {
-        name: name,
-        whatsapp: normalizedNumber,
-        level: parseInt(level),
-        phoneType: formData.phoneType,
-        joinedAt: serverTimestamp(),
-        source: "website",
-        premiumGranted: false,
-      });
+      if (!res.ok) {
+        // 400 carries a specific validation message; anything else is generic.
+        setError(
+          res.status === 400 && data.error
+            ? data.error
+            : "Something went wrong. Please try again.",
+        );
+        return;
+      }
 
       setSubmitted(true);
     } catch (err) {

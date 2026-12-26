@@ -10,6 +10,7 @@ import {
   Mail,
   ShieldAlert,
 } from "lucide-react";
+import { PORTAL_API_URL } from "../config/portalApi";
 
 export default function DeleteAccountPage() {
   const [formData, setFormData] = useState({
@@ -31,7 +32,7 @@ export default function DeleteAccountPage() {
     setErrorMsg("");
     try {
       const res = await fetch(
-        `${import.meta.env.VITE_PORTAL_API_URL}/api/deletion-request`,
+        `${PORTAL_API_URL}/api/deletion-request`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

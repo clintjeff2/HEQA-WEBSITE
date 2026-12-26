@@ -9,6 +9,7 @@ import {
   Loader2,
   ShieldCheck,
 } from "lucide-react";
+import { PORTAL_API_URL } from "../config/portalApi";
 
 const DATA_TYPES = [
   { id: "analytics", label: "Study analytics & performance history" },
@@ -47,7 +48,7 @@ export default function DeleteDataPage() {
     setErrorMsg("");
     try {
       const res = await fetch(
-        `${import.meta.env.VITE_PORTAL_API_URL}/api/deletion-request`,
+        `${PORTAL_API_URL}/api/deletion-request`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
